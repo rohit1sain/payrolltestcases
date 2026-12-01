@@ -1,212 +1,25 @@
 {
   "format": "pulseqa",
   "version": 1,
-  "exportedAt": "2026-11-19T14:03:46.474Z",
+  "exportedAt": "2026-12-01T11:06:13.648Z",
   "tests": [
     {
-      "createdAt": 1795095579228,
-      "id": "t_mwnlk5lof1xmj7",
-      "info": {
-        "description": "",
-        "preconditions": "",
-        "testData": "",
-        "expected": "",
-        "tags": "",
-        "priority": "Medium",
-        "notes": ""
-      },
-      "lastRun": {
-        "at": 1795095901057,
-        "status": "pass",
-        "results": {
-          "s_mwnllduskamjaq": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllihc4w2s1n": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllihu71jyyo": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllj5hbeybvh": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlljv4n7gdet": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlllkjb6rf5l": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllm1j9urzwb": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllm479sn2u9": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllpgtjm7bgk": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllpqgpgn4dz": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllupvw9opxj": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllw6ksn0wci": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllxc9atepmx": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllxcjcznm1h": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnllysakdi8lf": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm070my22dp": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm3461pos80": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm351t1p2fk": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm35t0r37kk": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm48vto4c3k": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm4i807pc62": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm5meutqczy": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm5ncdt1a4g": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlm7ubhqib22": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmai40juwvj": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmcjilzugrr": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmckuzb6w3p": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmebmwsdmhn": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmgjivmhhj9": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmh5wltlknf": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmicbfm0i5d": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmkil5ybnnx": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmljyecy325": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmn45trwpih": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmr6kdwdm0c": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmrv193ur41": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmrwv54nhbi": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmszm3er5kd": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmvc11g85n1": {
-            "status": "warn",
-            "msg": "Selected locator failed; passed with css=button.MuiButton-text.MuiButton-textPrimary:nth-of-type(3)"
-          },
-          "s_mwnlmwt2tl1tom": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnlmy45gsjvo0": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnln1jhyui9uh": {
-            "status": "pass",
-            "msg": ""
-          },
-          "s_mwnln9u9xweori": {
-            "status": "pass",
-            "msg": ""
-          }
-        },
-        "from": 0
-      },
+      "id": "t_mx4k0onjujgmwo",
       "name": "My first test",
+      "createdAt": 1796120916175,
+      "updatedAt": 1796123122402,
       "steps": [
         {
-          "id": "s_mwnllduskamjaq",
+          "id": "s_mx4l9fhcgvk1hm",
           "cmd": "open",
           "locators": [],
           "selIdx": 0,
           "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/",
+          "value": "https://staging.payroll.lmdmax.com/Chat",
           "label": "",
           "kind": "",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
           "expected": "",
           "actual": "Pass",
           "shotId": null,
@@ -214,444 +27,214 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnllihc4w2s1n",
+          "id": "s_mx4l9i2llf5ip5",
+          "cmd": "click",
+          "locators": [
+            {
+              "type": "xpath",
+              "value": "//button[normalize-space()='0Chat']"
+            },
+            {
+              "type": "xpath",
+              "value": "//div[@id='root']/div[2]/div/div[1]/div[1]/div[5]/button"
+            },
+            {
+              "type": "css",
+              "value": "div:nth-of-type(5) > button.MuiButton-text.MuiButton-textPrimary"
+            },
+            {
+              "type": "xpath",
+              "value": "/html/body/div[1]/div[2]/div/div[1]/div[1]/div[5]/button"
+            }
+          ],
+          "selIdx": 0,
+          "frames": [],
+          "value": "",
+          "label": "0 Chat",
+          "kind": "button",
+          "note": "",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
+          "expected": "",
+          "actual": "Pass",
+          "shotId": "i_mx4l9illgxlwj9",
+          "enabled": true,
+          "customDesc": "",
+          "secret": false
+        },
+        {
+          "id": "s_mx4l9i9y5om9j4",
+          "cmd": "navigated",
+          "locators": [],
+          "selIdx": 0,
+          "frames": [],
+          "value": "https://staging.payroll.lmdmax.com/Chat",
+          "label": "",
+          "kind": "",
+          "note": "",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
+          "expected": "",
+          "actual": "Pass",
+          "shotId": null,
+          "enabled": true,
+          "customDesc": ""
+        },
+        {
+          "id": "s_mx4l9jn1gd3pd0",
+          "cmd": "click",
+          "locators": [
+            {
+              "type": "xpath",
+              "value": "//button[normalize-space()='Unregistered']"
+            },
+            {
+              "type": "css",
+              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(3)"
+            },
+            {
+              "type": "xpath",
+              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[3]"
+            }
+          ],
+          "selIdx": 0,
+          "frames": [],
+          "value": "",
+          "label": "Unregistered",
+          "kind": "button",
+          "note": "",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
+          "expected": "",
+          "actual": "Pass",
+          "shotId": "i_mx4l9k3790vryx",
+          "enabled": true,
+          "customDesc": "",
+          "secret": false
+        },
+        {
+          "id": "s_mx4l9knn12un5p",
+          "cmd": "click",
+          "locators": [
+            {
+              "type": "xpath",
+              "value": "//li[normalize-space()='19+19295331165hi767575004:12 pm']"
+            },
+            {
+              "type": "css",
+              "value": "li.MuiMenuItem-gutters:nth-of-type(1)"
+            },
+            {
+              "type": "xpath",
+              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[3]/li[1]"
+            }
+          ],
+          "selIdx": 0,
+          "frames": [],
+          "value": "",
+          "label": "19 +19295331165 hi767575 04:12 pm",
+          "kind": "menu item",
+          "note": "",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
+          "expected": "",
+          "actual": "Pass — Selected locator failed; passed with css=li.MuiMenuItem-gutters:nth-of-type(1)",
+          "shotId": "i_mx4l9l4v6hpnmh",
+          "enabled": true,
+          "customDesc": "",
+          "secret": false
+        },
+        {
+          "id": "s_mx4l9q2sokc6l9",
           "cmd": "type",
           "locators": [
             {
-              "type": "id",
-              "value": "email"
-            },
-            {
-              "type": "name",
-              "value": "email"
+              "type": "css",
+              "value": "[placeholder=\"Type Message...\"]"
             },
             {
               "type": "xpath",
-              "value": "//input[@id='email']"
-            },
-            {
-              "type": "xpath",
-              "value": "//input[@name='email']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div[2]/div/div/form/div[1]/div/input"
+              "value": "//textarea[@placeholder='Type Message...']"
             },
             {
               "type": "css",
-              "value": "div.MuiFormControl-marginNormal.MuiFormControl-fullWidth:nth-of-type(1) > div.MuiInputBase-colorPrimary.MuiInputBase-fullWidth > input.MuiInputBase-input.MuiOutlinedInput-input"
+              "value": "textarea.MuiInputBase-input.MuiInputBase-inputMultiline:nth-of-type(1)"
             },
             {
               "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div[2]/div/div/form/div[1]/div/input"
+              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div[2]/div[4]/div[2]/div/textarea[1]"
             }
           ],
           "selIdx": 0,
           "frames": [],
-          "value": "shweta967@gmail.com",
-          "label": "Email ID *",
+          "value": "",
+          "label": "Type Message...",
           "kind": "field",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnllipvc7uaur",
+          "shotId": "i_mx4l9q9u6gx97e",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnllihu71jyyo",
-          "cmd": "type",
-          "locators": [
-            {
-              "type": "id",
-              "value": "password"
-            },
-            {
-              "type": "name",
-              "value": "password"
-            },
-            {
-              "type": "xpath",
-              "value": "//input[@id='password']"
-            },
-            {
-              "type": "xpath",
-              "value": "//input[@name='password']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div[2]/div/div/form/div[2]/div/input"
-            },
-            {
-              "type": "css",
-              "value": "div.MuiFormControl-marginNormal.MuiFormControl-fullWidth:nth-of-type(2) > div.MuiInputBase-colorPrimary.MuiInputBase-fullWidth > input.MuiInputBase-input.MuiOutlinedInput-input"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div[2]/div/div/form/div[2]/div/input"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "Dhakar@1234",
-          "label": "Password *",
-          "kind": "field",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnllj8q3ruwgx",
-          "enabled": true,
-          "customDesc": "",
-          "secret": true
-        },
-        {
-          "id": "s_mwnllj5hbeybvh",
+          "id": "s_mx4l9q6ni3lw7e",
           "cmd": "click",
           "locators": [
             {
-              "type": "id",
-              "value": "signInButton"
-            },
-            {
               "type": "xpath",
-              "value": "//button[@id='signInButton']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div[2]/div/div/div[2]/div[2]/button"
+              "value": "//button[normalize-space()='Drivers']"
             },
             {
               "type": "css",
-              "value": "button.MuiIconButton-sizeMedium.jss8"
+              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(2)"
             },
             {
               "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div[2]/div/div/div[2]/div[2]/button"
+              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[2]"
             }
           ],
           "selIdx": 0,
           "frames": [],
           "value": "",
-          "label": "signInButton",
+          "label": "Drivers",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlljvuy6xd3k",
+          "shotId": "i_mx4l9r6gpg331d",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlljv4n7gdet",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/dsp",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/dsp",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnlllkjb6rf5l",
+          "id": "s_mx4l9rvrif3ouv",
           "cmd": "click",
           "locators": [
-            {
-              "type": "css",
-              "value": "div:nth-of-type(2) > button.MuiIconButton-sizeMedium"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div[2]/div/div/div/div/div[2]/button"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/dsp",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlllpx94xfnj",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnllm1j9urzwb",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/dashboard",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/dashboard",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnllm479sn2u9",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/dashboard?date=11-19-2026",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/dashboard?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnllpgtjm7bgk",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Next']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div/div[2]/div/div[1]/div[2]/button"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(2) > button.MuiButton-contained.MuiButton-containedPrimary"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[1]/div[2]/button"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Next",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/dashboard?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnllpmwee2lg1",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnllpqgpgn4dz",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=11-19-2026",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnllupvw9opxj",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/workflow?date=11-19-2026",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnllw6ksn0wci",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "css",
-              "value": "[aria-label=\"Profile\"]"
-            },
-            {
-              "type": "xpath",
-              "value": "//button[@aria-label='Profile']"
-            },
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Shweta']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div/div[1]/div[2]/div/button"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(2) > div > button.MuiButton-text.MuiButton-textPrimary"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[1]/div[2]/div/button"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Profile",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnllwdnie44cf",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnllxc9atepmx",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//li[normalize-space()='Settings']"
-            },
-            {
-              "type": "xpath",
-              "value": "//ul[@role='menu']/li[2]"
-            },
             {
               "type": "css",
               "value": "li.MuiMenuItem-gutters:nth-of-type(2)"
             },
             {
               "type": "xpath",
-              "value": "/html/body/div[3]/div[3]/ul/li[2]"
+              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[3]/li[2]"
             }
           ],
           "selIdx": 0,
           "frames": [],
           "value": "",
-          "label": "Settings",
+          "label": "BO Braedon Olsen Hi Braedon Olsen, For 2026-09-29, your r…",
           "kind": "menu item",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnllxkfo4f0x3",
+          "shotId": "i_mx4l9u0rshx1c6",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnllxcjcznm1h",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/settings",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/settings",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnllysakdi8lf",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//p[normalize-space()='Bulk Message Settings']"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(4) > p.MuiTypography-body1"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div/div[1]/div[2]/div[2]/div[4]/p"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Bulk Message Settings",
-          "kind": "text",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/settings",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnllz1kaen6s9",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlm070my22dp",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//div[normalize-space()='Paycom & Dispatch Report']"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div/div[2]/div[2]/div/div[1]/div[2]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Paycom & Dispatch Report",
-          "kind": "element",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/settings",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlm0dbbpllur",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlm3461pos80",
+          "id": "s_mx4l9tnmyov7fl",
           "cmd": "click",
           "locators": [
             {
@@ -664,7 +247,7 @@
             },
             {
               "type": "css",
-              "value": "div:nth-of-type(2) > button.MuiButton-text.MuiButton-textPrimary"
+              "value": "div.jss5:nth-of-type(1) > div:nth-of-type(2) > button.MuiButton-text.MuiButton-textPrimary"
             },
             {
               "type": "xpath",
@@ -677,16 +260,16 @@
           "label": "WorkFlow",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/settings",
+          "url": "https://staging.payroll.lmdmax.com/Chat",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlm3eypiz0me",
+          "shotId": "i_mx4l9ul24ytw1q",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlm351t1p2fk",
+          "id": "s_mx4l9tpmcva1ev",
           "cmd": "navigated",
           "locators": [],
           "selIdx": 0,
@@ -703,16 +286,16 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnlm35t0r37kk",
+          "id": "s_mx4l9tt313qcyb",
           "cmd": "navigated",
           "locators": [],
           "selIdx": 0,
           "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/WorkFlow?date=11-19-2026",
+          "value": "https://staging.payroll.lmdmax.com/WorkFlow?date=12-01-2026",
           "label": "",
           "kind": "",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/WorkFlow?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/WorkFlow?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
           "shotId": null,
@@ -720,7 +303,7 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnlm48vto4c3k",
+          "id": "s_mx4l9v60yt8mdy",
           "cmd": "click",
           "locators": [
             {
@@ -746,25 +329,25 @@
           "label": "Next",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/WorkFlow?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/WorkFlow?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlm4eltat3po",
+          "shotId": "i_mx4l9vcz3d83f4",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlm4i807pc62",
+          "id": "s_mx4l9voyuq5bt3",
           "cmd": "navigated",
           "locators": [],
           "selIdx": 0,
           "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=11-19-2026",
+          "value": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=12-01-2026",
           "label": "",
           "kind": "",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
           "shotId": null,
@@ -772,7 +355,7 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnlm5meutqczy",
+          "id": "s_mx4l9w414n6d8t",
           "cmd": "click",
           "locators": [
             {
@@ -798,25 +381,25 @@
           "label": "Next",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/Workflow/new_users?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlm5tmwj1d3j",
+          "shotId": "i_mx4l9x07y5e1d6",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlm5ncdt1a4g",
+          "id": "s_mx4l9wbff80otu",
           "cmd": "navigated",
           "locators": [],
           "selIdx": 0,
           "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=11-19-2026",
+          "value": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=12-01-2026",
           "label": "",
           "kind": "",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
           "shotId": null,
@@ -824,77 +407,7 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnlm7ubhqib22",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "css",
-              "value": "[aria-label=\"Close\"]"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@aria-label='Close']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@role='presentation']/div[3]/div[1]/div"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1) > div"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[3]/div[3]/div[1]/div"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Close",
-          "kind": "element",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlm7ztsi8ku5",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmai40juwvj",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "(//button[normalize-space()='View Report'])[2]"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(5) > div:nth-of-type(2) > button.MuiButton-contained.MuiButton-containedPrimary"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[4]/div[3]/div[5]/div[2]/button"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "View Report",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmanjds56od",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmcjilzugrr",
+          "id": "s_mx4l9x27n225cz",
           "cmd": "click",
           "locators": [
             {
@@ -920,25 +433,25 @@
           "label": "Next",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/compare_table?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlmcqes2v31b",
+          "shotId": "i_mx4l9y4eeh0jop",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlmckuzb6w3p",
+          "id": "s_mx4l9xblpyrdi7",
           "cmd": "navigated",
           "locators": [],
           "selIdx": 0,
           "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "value": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "label": "",
           "kind": "",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
           "shotId": null,
@@ -946,42 +459,7 @@
           "customDesc": ""
         },
         {
-          "id": "s_mwnlmebmwsdmhn",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Compared with Paycom and service report']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@role='tablist']/button[1]"
-            },
-            {
-              "type": "css",
-              "value": "button.MuiTab-textColorPrimary:nth-of-type(1)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[1]/div[2]/div[1]/div/div/button[1]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "COMPARED WITH PAYCOM AND SERVICE REPORT",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmeqaav1msj",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmgjivmhhj9",
+          "id": "s_mx4la0jp3jndwq",
           "cmd": "click",
           "locators": [
             {
@@ -1007,126 +485,52 @@
           "label": "Send",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlmgs0mgrgz1",
+          "shotId": "i_mx4la3t0ita38p",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlmh5wltlknf",
+          "id": "s_mx4la14937jkwd",
           "cmd": "click",
           "locators": [
             {
               "type": "xpath",
-              "value": "//li[normalize-space()='Send Manually']"
-            },
-            {
-              "type": "xpath",
-              "value": "//ul[@role='menu']/li[1]"
+              "value": "//div[@role='presentation']/div[1]"
             },
             {
               "type": "css",
-              "value": "li.MuiMenuItem-gutters:nth-of-type(1)"
+              "value": "div.MuiBackdrop-invisible:nth-of-type(1)"
             },
             {
               "type": "xpath",
-              "value": "/html/body/div[3]/div[3]/ul/li[1]"
+              "value": "/html/body/div[3]/div[1]"
             }
           ],
           "selIdx": 0,
           "frames": [],
           "value": "",
-          "label": "Send Manually",
-          "kind": "menu item",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmhhbvz60c6",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmicbfm0i5d",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//div[normalize-space()='Amazon Flex - Missing Day In']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@role='presentation']/div[3]/div[2]/div[1]/div[1]/div"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[3]/div[3]/div[2]/div[1]/div[1]/div"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Amazon Flex - Missing Day In",
+          "label": "",
           "kind": "element",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "expected": "",
           "actual": "Pass",
-          "shotId": "i_mwnlmikpb1hvyr",
+          "shotId": null,
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlmkil5ybnnx",
+          "id": "s_mx4la42494ud3f",
           "cmd": "click",
           "locators": [
             {
               "type": "xpath",
-              "value": "//li[normalize-space()='Amazon Flex - Missing on TimeDetail']"
-            },
-            {
-              "type": "xpath",
-              "value": "//ul[@role='menu']/li[8]"
-            },
-            {
-              "type": "css",
-              "value": "li.MuiMenuItem-gutters:nth-of-type(8)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[4]/div[3]/ul/li[8]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Amazon Flex - Missing on TimeDetail",
-          "kind": "menu item",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmku75oujmo",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmljyecy325",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Send to All Drivers']"
+              "value": "//button[normalize-space()='Send to Selected Drivers']"
             },
             {
               "type": "xpath",
@@ -1144,19 +548,19 @@
           "selIdx": 0,
           "frames": [],
           "value": "",
-          "label": "Send To All Drivers",
+          "label": "Send To Selected Drivers",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmlt03kuq64",
+          "actual": "Fail — Element not found: xpath=//button[normalize-space()='Send to Selected Drivers']",
+          "shotId": "i_mx4la4znpxotp3",
           "enabled": true,
           "customDesc": "",
           "secret": false
         },
         {
-          "id": "s_mwnlmn45trwpih",
+          "id": "s_mx4la4yi0rcncv",
           "cmd": "click",
           "locators": [
             {
@@ -1182,285 +586,112 @@
           "label": "Yes, Send",
           "kind": "button",
           "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
+          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=12-01-2026",
           "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmnc2ua06p9",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmr6kdwdm0c",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Cancel']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@role='presentation']/div[3]/div[3]/button[1]"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(3) > div:nth-of-type(3) > button.MuiButton-text.MuiButton-textPrimary:nth-of-type(1)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[3]/div[3]/div[3]/button[1]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Cancel",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmrh8lpwnmy",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmrv193ur41",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='20Chat']"
-            },
-            {
-              "type": "xpath",
-              "value": "//div[@id='root']/div[2]/div/div[1]/div[1]/div[5]/button"
-            },
-            {
-              "type": "css",
-              "value": "div:nth-of-type(5) > button.MuiButton-text.MuiButton-textPrimary"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[1]/div[1]/div[5]/button"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "20 Chat",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/workflow/FinalTablePaycom?date=11-19-2026",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlms8s9ef6dl",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmrwv54nhbi",
-          "cmd": "navigated",
-          "locators": [],
-          "selIdx": 0,
-          "frames": [],
-          "value": "https://staging.payroll.lmdmax.com/Chat",
-          "label": "",
-          "kind": "",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": null,
-          "enabled": true,
-          "customDesc": ""
-        },
-        {
-          "id": "s_mwnlmszm3er5kd",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Drivers']"
-            },
-            {
-              "type": "css",
-              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(2)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[2]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Drivers",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmt71cl6cgm",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmvc11g85n1",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Unregistered1']"
-            },
-            {
-              "type": "css",
-              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(3)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[3]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Unregistered 1",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass — Selected locator failed; passed with css=button.MuiButton-text.MuiButton-textPrimary:nth-of-type(3)",
-          "shotId": "i_mwnlmvoicx1pdg",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmwt2tl1tom",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Drivers']"
-            },
-            {
-              "type": "css",
-              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(2)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[2]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Drivers",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmy5o8k9f1m",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnlmy45gsjvo0",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "//button[normalize-space()='Drivers']"
-            },
-            {
-              "type": "css",
-              "value": "button.MuiButton-text.MuiButton-textPrimary:nth-of-type(2)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[2]/button[2]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "Drivers",
-          "kind": "button",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlmyiaevknfe",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnln1jhyui9uh",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "css",
-              "value": "li.MuiMenuItem-gutters:nth-of-type(1)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[1]/div/div[3]/li[1]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "VA Victor Azeh Hi Victor Azeh, This is the PAYA12121 Payr…",
-          "kind": "menu item",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnln2w4f3cs7p",
-          "enabled": true,
-          "customDesc": "",
-          "secret": false
-        },
-        {
-          "id": "s_mwnln9u9xweori",
-          "cmd": "click",
-          "locators": [
-            {
-              "type": "xpath",
-              "value": "(//div[normalize-space()='VAVictor Azeh'])[1]"
-            },
-            {
-              "type": "css",
-              "value": "div.MuiGrid-item:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1)"
-            },
-            {
-              "type": "xpath",
-              "value": "/html/body/div[1]/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div[1]/div[1]"
-            }
-          ],
-          "selIdx": 0,
-          "frames": [],
-          "value": "",
-          "label": "VA Victor Azeh",
-          "kind": "element",
-          "note": "",
-          "url": "https://staging.payroll.lmdmax.com/Chat",
-          "expected": "",
-          "actual": "Pass",
-          "shotId": "i_mwnlna0mmyj706",
+          "actual": "Not run",
+          "shotId": "i_mx4la5u7tzlcle",
           "enabled": true,
           "customDesc": "",
           "secret": false
         }
       ],
-      "updatedAt": 1795095901057
+      "info": {
+        "description": "",
+        "preconditions": "",
+        "testData": "",
+        "expected": "",
+        "tags": "",
+        "priority": "Medium",
+        "notes": ""
+      },
+      "lastRun": {
+        "at": 1796123122402,
+        "status": "fail",
+        "results": {
+          "s_mx4l9fhcgvk1hm": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9i2llf5ip5": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9i9y5om9j4": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9jn1gd3pd0": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9knn12un5p": {
+            "status": "warn",
+            "msg": "Selected locator failed; passed with css=li.MuiMenuItem-gutters:nth-of-type(1)"
+          },
+          "s_mx4l9q2sokc6l9": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9q6ni3lw7e": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9rvrif3ouv": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9tnmyov7fl": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9tpmcva1ev": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9tt313qcyb": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9v60yt8mdy": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9voyuq5bt3": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9w414n6d8t": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9wbff80otu": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9x27n225cz": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4l9xblpyrdi7": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4la0jp3jndwq": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4la14937jkwd": {
+            "status": "pass",
+            "msg": ""
+          },
+          "s_mx4la42494ud3f": {
+            "status": "fail",
+            "msg": "Element not found: xpath=//button[normalize-space()='Send to Selected Drivers']",
+            "shotId": "i_mx4lbyz7e1wc1l"
+          }
+        },
+        "from": 0
+      }
     }
   ]
 }
